@@ -30,6 +30,8 @@ ul { list-style: none; }
 .cell { display: grid; gap: 8px; }
 .s2 { grid-column: span 2; }
 .s3 { grid-column: span 3; }
+.stack { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 12px; align-items: start; }
+.stack.s2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .cap { display: grid; gap: 2px; overflow-wrap: anywhere; }
 .cap .m { font: 400 10px/1.4 var(--mono); color: var(--grey); }
 .cell:hover .t { text-decoration: underline; text-underline-offset: 3px; }
@@ -97,6 +99,7 @@ pre { font-size: 10px; line-height: 1.25; margin-bottom: 48px; }
   .row { display: contents; }
   .gap { display: none; }
   .s3 { grid-column: span 2; }
+  .stack { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 32px; }
   .thead { display: none; }
   .table a { grid-template-columns: 1fr 70px 96px; grid-template-rows: auto 1fr; column-gap: 16px; row-gap: 4px; }
   .table .media, .table .venue { display: none; }
@@ -114,6 +117,7 @@ pre { font-size: 10px; line-height: 1.25; margin-bottom: 48px; }
   .top { grid-template-columns: 1fr auto; }
   .top nav { gap: 16px; }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 10px; padding-top: 14px; }
+  .stack { gap: 28px 10px; }
   .figs { width: 100%; margin-left: 0; gap: 10px; }
   .info dl div { grid-template-columns: 92px 1fr; }
   .facts > div { grid-template-columns: 1fr; gap: 8px; }
