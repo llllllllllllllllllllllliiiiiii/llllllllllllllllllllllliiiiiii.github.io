@@ -33,6 +33,7 @@ ul { list-style: none; }
 .stack { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 12px; align-items: start; }
 .stack.s2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .stack.s1 { grid-template-columns: minmax(0, 1fr); }
+.cell.narrow { display: none; }
 .cap { display: grid; gap: 2px; overflow-wrap: anywhere; }
 .cap .m { font: 400 10px/1.4 var(--mono); color: var(--grey); }
 .cell:hover .t { text-decoration: underline; text-underline-offset: 3px; }
@@ -102,6 +103,8 @@ pre { font-size: 10px; line-height: 1.25; margin-bottom: 48px; }
   .s3 { grid-column: span 2; }
   .stack { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 32px; }
   .stack.tall { grid-row: span 2; }
+  .cell.wide { display: none; }
+  .cell.narrow { display: grid; }
   .thead { display: none; }
   .table a { grid-template-columns: 1fr 70px 96px; grid-template-rows: auto 1fr; column-gap: 16px; row-gap: 4px; }
   .table .media, .table .venue { display: none; }
