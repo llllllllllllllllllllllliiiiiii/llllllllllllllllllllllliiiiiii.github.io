@@ -101,6 +101,7 @@ pre { font-size: 10px; line-height: 1.25; margin-bottom: 48px; }
   .gap { display: none; }
   .s3 { grid-column: span 2; }
   .stack { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 32px; }
+  .stack.tall { grid-row: span 2; }
   .thead { display: none; }
   .table a { grid-template-columns: 1fr 70px 96px; grid-template-rows: auto 1fr; column-gap: 16px; row-gap: 4px; }
   .table .media, .table .venue { display: none; }
@@ -119,6 +120,7 @@ pre { font-size: 10px; line-height: 1.25; margin-bottom: 48px; }
   .top nav { gap: 16px; }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 10px; padding-top: 14px; }
   .stack { gap: 28px 10px; }
+  .stack.tall { grid-row: auto; }
   .figs { width: 100%; margin-left: 0; gap: 10px; }
   .figs.tall { grid-template-columns: 1fr !important; }
   .info dl div { grid-template-columns: 92px 1fr; }
