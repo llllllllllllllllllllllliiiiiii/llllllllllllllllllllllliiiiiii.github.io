@@ -103,6 +103,8 @@ pre { font-size: 10px; line-height: 1.25; margin-bottom: 48px; }
   .s3 { grid-column: span 2; }
   .stack { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 32px; }
   .stack.tall { grid-row: span 2; }
+  .stack.flat { display: contents; }
+  .cell.grow { grid-column: span 2; }
   .cell.wide { display: none; }
   .cell.narrow { display: grid; }
   .thead { display: none; }
