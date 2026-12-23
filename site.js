@@ -1,3 +1,8 @@
+// Гифки (короткие ролики без звука) стоят на первом кадре, если в системе включено «Уменьшение движения».
+if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.querySelectorAll("video.gif").forEach((v) => { v.autoplay = false; v.pause(); v.controls = !v.closest("a"); });
+}
+
 // Видео YouTube и Vimeo подгружаются только после нажатия. Без JavaScript ссылка ведёт на сам ролик.
 document.querySelectorAll(".play").forEach((a) => {
   a.addEventListener("click", (e) => {
